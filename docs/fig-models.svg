@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="300" viewBox="0 0 1180 300" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4b2"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7ee8fa"/></marker></defs>
+<rect x=".5" y=".5" width="1179" height="299" rx="10" fill="#0b0f14" stroke="#2a3140"/>
+<text x="22" y="28" font-size="11.5" fill="#9aa4b2" text-anchor="start" font-weight="600">SEVERAL MODELS OPEN · EDITS LAND ON THE CURRENT ONE · THE OTHERS ARE SOURCES</text>
+<line x1="22" y1="38" x2="1158" y2="38" stroke="#2a3140"/>
+<rect x="40" y="68" width="200" height="170" rx="6" fill="#9aa4b2" fill-opacity="0.08" stroke="#9aa4b2"/>
+<text x="140.0" y="151.0" font-size="14" fill="#e5e7eb" text-anchor="middle">tuned</text>
+<text x="140.0" y="168.0" font-size="11.5" fill="#9aa4b2" text-anchor="middle">load tuned/ --as tuned</text>
+<rect x="920" y="68" width="220" height="170" rx="6" fill="#7ee8fa" fill-opacity="0.18" stroke="#7ee8fa"/>
+<text x="1030.0" y="151.0" font-size="14" fill="#e5e7eb" text-anchor="middle">base ★ current</text>
+<text x="1030.0" y="168.0" font-size="11.5" fill="#9aa4b2" text-anchor="middle">the prompt shows it: ws[base]></text>
+<rect x="290" y="68" width="580" height="50" rx="6" fill="#5aa9ff" fill-opacity="0.12" stroke="#5aa9ff"/>
+<text x="580.0" y="91.0" font-size="14" fill="#e5e7eb" text-anchor="middle">merge tuned --method ties | linear | dare | stock | soup</text>
+<text x="580.0" y="108.0" font-size="11.5" fill="#9aa4b2" text-anchor="middle">weights blended into base, staged</text>
+<path d="M240 93L290 93" fill="none" stroke="#9aa4b2" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M870 93L920 93" fill="none" stroke="#5aa9ff" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="290" y="128" width="580" height="50" rx="6" fill="#8b7bff" fill-opacity="0.12" stroke="#8b7bff"/>
+<text x="580.0" y="151.0" font-size="14" fill="#e5e7eb" text-anchor="middle">task-vector make base tuned → τ = tuned − base</text>
+<text x="580.0" y="168.0" font-size="11.5" fill="#9aa4b2" text-anchor="middle">then apply --scale s · line-scale --start a --end b</text>
+<path d="M240 153L290 153" fill="none" stroke="#9aa4b2" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M870 153L920 153" fill="none" stroke="#8b7bff" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="290" y="188" width="580" height="50" rx="6" fill="#34d399" fill-opacity="0.12" stroke="#34d399"/>
+<text x="580.0" y="211.0" font-size="14" fill="#e5e7eb" text-anchor="middle">transplant tuned:layers.1.0 layers.1.0 · graft tuned:&lt;sel&gt; &lt;dst&gt;</text>
+<text x="580.0" y="228.0" font-size="11.5" fill="#9aa4b2" text-anchor="middle">one head, or any region</text>
+<path d="M240 213L290 213" fill="none" stroke="#9aa4b2" stroke-width="1.5" marker-end="url(#a)"/>
+<path d="M870 213L920 213" fill="none" stroke="#34d399" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="40" y="270" font-size="11.5" fill="#fbbf24" text-anchor="start">load switches to the model it loads → use base to come back · compare base tuned --by layer shows how far apart they are</text>
+<text x="40" y="288" font-size="11.5" fill="#4b5563" text-anchor="start">all three operations default to --scan: nothing moves until --apply</text>
+</svg>

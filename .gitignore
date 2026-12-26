@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ws_history
+.DS_Store
+*.safetensors
+*.pt
+*.pth
+*.npz
+!tests/**/*.safetensors
+!tests/**/*.pt
+!tests/**/*.npz
+# generated demo models: track only the single-file tiny-qwen the docs use
+fixtures/*
+!fixtures/tiny-qwen/
+!fixtures/tiny-qwen/*.safetensors
+!fixtures/tiny-qwen/config.json

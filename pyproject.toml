@@ -1,0 +1,57 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "weightshell"
+dynamic = ["version"]
+description = "A shell and CLI for reading, writing and engineering neural network weights."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "9braxanet" }]
+keywords = ["weights", "safetensors", "model-merging", "task-vectors", "jax", "interpretability", "llm"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "jax>=0.4.30",          # compute backend (CPU by default; 64-bit mode enabled in ws/backend.py)
+    "numpy>=1.26",          # file I/O, hashing and rendering boundaries only
+    "safetensors>=0.4",
+    "rich>=13",
+    "prompt_toolkit>=3.0",
+]
+
+[project.optional-dependencies]
+mlx = ["mlx>=0.20", "mlx-lm>=0.20"]
+torch = ["torch>=2.1", "transformers>=4.40"]
+# experimental and not installed by default: Apple's Metal plugin for JAX.  It has no 64-bit
+# float support, so patch deltas lose their bit-exactness; see README "Backend".
+metal = ["jax-metal"]
+dev = ["pytest>=8"]
+
+[project.urls]
+Repository = "https://github.com/9braxanet/weightshell"
+Documentation = "https://github.com/9braxanet/weightshell/blob/main/docs/MANUAL.md"
+Issues = "https://github.com/9braxanet/weightshell/issues"
+
+[project.scripts]
+ws = "ws.cli:main"
+
+[tool.setuptools.dynamic]
+version = { attr = "ws.__version__" }
+
+[tool.setuptools.packages.find]
+include = ["ws", "ws.*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

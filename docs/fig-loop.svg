@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="250" viewBox="0 0 1180 250" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa4b2"/></marker><marker id="ac" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7ee8fa"/></marker></defs>
+<rect x=".5" y=".5" width="1179" height="249" rx="10" fill="#0b0f14" stroke="#2a3140"/>
+<text x="22" y="28" font-size="11.5" fill="#9aa4b2" text-anchor="start" font-weight="600">THE LOOP EVERY EDIT FOLLOWS</text>
+<line x1="22" y1="38" x2="1158" y2="38" stroke="#2a3140"/>
+<rect x="34" y="66" width="172" height="58" rx="6" fill="#7ee8fa" fill-opacity="0.12" stroke="#7ee8fa"/>
+<text x="120.0" y="93.0" font-size="14" fill="#e5e7eb" text-anchor="middle">address</text>
+<text x="120.0" y="110.0" font-size="11.5" fill="#9aa4b2" text-anchor="middle">layers.12.mlp.down_proj</text>
+<path d="M206 95.0L222 95.0" fill="none" stroke="#9aa4b2" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="222" y="66" width="172" height="58" rx="6" fill="#7ee8fa" fill-opacity="0.12" stroke="#7ee8fa"/>
+<text x="308.0" y="93.0" font-size="14" fill="#e5e7eb" text-anchor="middle">verb</text>
+<text x="308.0" y="110.0" font-size="11.5" fill="#9aa4b2" text-anchor="middle">scale · laser · merge …</text>
+<path d="M394 95.0L410 95.0" fill="none" stroke="#9aa4b2" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="410" y="66" width="172" height="58" rx="6" fill="#fbbf24" fill-opacity="0.12" stroke="#fbbf24"/>
+<text x="496.0" y="93.0" font-size="14" fill="#e5e7eb" text-anchor="middle">staged edit</text>
+<text x="496.0" y="110.0" font-size="11.5" fill="#9aa4b2" text-anchor="middle">proposed values</text>
+<path d="M582 95.0L598 95.0" fill="none" stroke="#9aa4b2" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="598" y="66" width="172" height="58" rx="6" fill="#5aa9ff" fill-opacity="0.12" stroke="#5aa9ff"/>
+<text x="684.0" y="93.0" font-size="14" fill="#e5e7eb" text-anchor="middle">diff</text>
+<text x="684.0" y="110.0" font-size="11.5" fill="#9aa4b2" text-anchor="middle">what moved, how much</text>
+<path d="M770 95.0L786 95.0" fill="none" stroke="#9aa4b2" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="786" y="66" width="172" height="58" rx="6" fill="#34d399" fill-opacity="0.12" stroke="#34d399"/>
+<text x="872.0" y="93.0" font-size="14" fill="#e5e7eb" text-anchor="middle">commit -m "why"</text>
+<text x="872.0" y="110.0" font-size="11.5" fill="#9aa4b2" text-anchor="middle">becomes a patch</text>
+<path d="M958 95.0L974 95.0" fill="none" stroke="#9aa4b2" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="974" y="66" width="172" height="58" rx="6" fill="#8b7bff" fill-opacity="0.12" stroke="#8b7bff"/>
+<text x="1060.0" y="93.0" font-size="14" fill="#e5e7eb" text-anchor="middle">patch</text>
+<text x="1060.0" y="110.0" font-size="11.5" fill="#9aa4b2" text-anchor="middle">undo · export · apply</text>
+<path d="M496.0 124L496.0 168" fill="none" stroke="#fbbf24" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="496.0" y="186" font-size="12.5" fill="#fbbf24" text-anchor="middle">discard</text>
+<text x="496.0" y="204" font-size="11.5" fill="#4b5563" text-anchor="middle">nothing happened</text>
+<path d="M684.0 124L684.0 168" fill="none" stroke="#5aa9ff" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="684.0" y="186" font-size="12.5" fill="#5aa9ff" text-anchor="middle">check --set prompts</text>
+<text x="684.0" y="204" font-size="11.5" fill="#4b5563" text-anchor="middle">loss before vs after: the judge</text>
+<path d="M1060.0 124L1060.0 168" fill="none" stroke="#8b7bff" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="1060.0" y="186" font-size="12.5" fill="#8b7bff" text-anchor="middle">undo · redo</text>
+<text x="1060.0" y="204" font-size="11.5" fill="#4b5563" text-anchor="middle">history is a stack you can walk</text>
+<text x="34" y="232" font-size="11.5" fill="#4b5563" text-anchor="start">every recipe scans first (--scan, doctor) and writes nothing · --apply is what fills the staged edit</text>
+</svg>
